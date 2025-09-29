@@ -1,0 +1,1 @@
+select producto,count(cantidad) from df group by 1 order by 2 desc limit 3;
